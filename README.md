@@ -1,12 +1,21 @@
-- 👋 Hi, I’m @AliLuckyyy
-- 👀 I’m interested in gaming
-- 🌱 I’m currently learning pyton
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Hey, I'm Ali Bakhtiari 👋
 
-<!---
-AliLuckyyy/AliLuckyyy is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Web3 Community Manager | Community Operations | Gaming
+
+I'm passionate about building online communities, exploring Web3, and gaming.
+
+🌐 Working in Web3 and crypto communities since 2021
+
+💬 Experienced in Telegram & Discord community management, moderation, and user support
+
+🤝 Interested in community growth, partnerships, and collaborations
+
+🎮 Competitive gaming enthusiast with 10,000+ hours of experience
+
+🌱 Currently improving my English and expanding my technical skills
+
+Connect with me
+
+X: @AliLuckyXyz
+
+Email: luckygamingttv@gmail.com
