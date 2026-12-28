@@ -5,13 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://alilucky.loc.cc/"><img src="https://img.shields.io/badge/My%20Website-alilucky.loc.cc-C6AC7B?style=for-the-badge&logo=googlechrome&logoColor=050B17" alt="My website" /></a>
+  <a href="https://alilucky.loc.cc/"><img src="https://img.shields.io/badge/%F0%9F%8D%80%20My%20Website-C6AC7B?style=for-the-badge" alt="My website" /></a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AliLuckyyy&label=Profile%20views&color=C6AC7B&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AliLuckyyy?label=Followers&color=0d2138&style=flat" alt="GitHub followers" />
-</p>
 
 ## Hey, I'm Lucky
 
@@ -36,13 +32,10 @@ Alongside my day to day work, I vibe code small tools and experiments around cry
 Currently exploring: AI assisted development, automation for community work, and small Web3 experiments.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/OBS%20Studio-302E31?style=for-the-badge&logo=obsstudio&logoColor=white" alt="OBS Studio" />
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=800&color=58A6FF&center=true&vCenter=true&width=680&height=40&lines=Building%2C%20breaking%2C%20fixing%2C%20learning;AI%20assisted%20development;Automation%20for%20community%20work;Small%20Web3%20experiments" alt="Building breaking fixing learning" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B17,50:C6AC7B,100:050B17&height=4&section=header" width="100%" alt="" />
 
 ## GitHub activity
 
