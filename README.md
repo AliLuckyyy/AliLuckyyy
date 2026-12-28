@@ -1,21 +1,33 @@
-Hey, I'm Ali Bakhtiari 👋
+# Hey, I'm Ali "Lucky" Bakhtiari 👋
 
-Web3 Community Manager | Community Operations | Gaming
+Web3 & Gaming Community Manager | Discord & Telegram moderation, partnerships & content
 
-I'm passionate about building online communities, exploring Web3, and gaming.
+I run crypto and gaming communities and turn daily chaos into clean, active chats.
 
-🌐 Working in Web3 and crypto communities since 2021
+- 6+ years in crypto communities
+- Independent Telegram community manager since November 2025: moderation, content, giveaways and partnerships
+- Community Partnerships & Collab Manager at Persian DAO (Feb 2023 – Sep 2025), a Discord community of about 600 members
+- Admin of a crypto news Telegram channel with 100,000+ subscribers (2019 – 2022)
+- 10,000+ hours in competitive gaming, with player-coaching experience
 
-💬 Experienced in Telegram & Discord community management, moderation, and user support
+What I do: Discord & Telegram moderation, onboarding and user support, events and AMAs, partnerships and giveaways, and content for X and YouTube.
 
-🤝 Interested in community growth, partnerships, and collaborations
+## 🌱 New here: vibe coding
 
-🎮 Competitive gaming enthusiast with 10,000+ hours of experience
+Community work is my main game. Coding is the new one I'm learning in public.
 
-🌱 Currently improving my English and expanding my technical skills
+Alongside my day-to-day work, I'm vibe-coding small tools and experiments around crypto, gaming, automation and AI — building, breaking, fixing and learning as I go. This GitHub is where those experiments land: some polished, some gloriously rough, all part of learning by building.
 
-Connect with me
+Currently exploring: AI-assisted development, automation for community work, and small Web3 experiments.
 
-X: @AliLuckyXyz
+Open to remote community roles.
 
-Email: luckygamingttv@gmail.com
+## Connect with me
+
+- X: [@AliLuckyXyz](https://x.com/AliLuckyXyz)
+- Telegram: @AliLuckyXyz
+- LinkedIn: [linkedin.com/in/aliluckyxyz](https://www.linkedin.com/in/aliluckyxyz/)
+- Medium: [aliluckyxyz.medium.com](https://aliluckyxyz.medium.com/)
+- Linktree: [linktr.ee/AliLuckyXyz](https://linktr.ee/AliLuckyXyz)
+- Website: [alilucky.loc.cc](https://alilucky.loc.cc/)
+- Email: luckygamingttv@gmail.com
