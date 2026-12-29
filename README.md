@@ -20,10 +20,6 @@ I run crypto and gaming communities and turn daily chaos into clean, active chat
 
 What I do: Discord and Telegram moderation, onboarding and user support, events and AMAs, partnerships and giveaways, and content for X and YouTube.
 
-## Open source contributions
-
-[ethereum.org #20360](https://github.com/ethereum/ethereum-org-website/pull/20360) · [ConnectKit #545](https://github.com/family/connectkit/pull/545) · [grammY #1351](https://github.com/grammyjs/website/pull/1351) · [Get-Started-with-Web3 #279](https://github.com/beihaili/Get-Started-with-Web3/pull/279) · [#280](https://github.com/beihaili/Get-Started-with-Web3/pull/280) · [Python-Discord-Bot-Template #126](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/pull/126) · [Discord-Channel-Moderator #14](https://github.com/Refloow/Discord-Channel-Moderator/pull/14)
-
 ## New here: vibe coding
 
 Community work is my main game. Coding is the new one, and I am learning it in public.
@@ -44,7 +40,7 @@ Currently exploring: AI assisted development, automation for community work, and
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliLuckyyy&bg_color=050B17&color=C6AC7B&line=C6AC7B&point=F5EFE0&area=true&area_color=C6AC7B&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Lucky's GitHub contribution activity graph" />
+  <img src="https://gitshine.com/card/AliLuckyyy?layout=snake" width="100%" alt="Lucky's animated contribution snake" />
 </p>
 
 <p align="center">
