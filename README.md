@@ -22,8 +22,6 @@ What I do: Discord and Telegram moderation, onboarding and user support, events 
 
 ## Open source contributions
 
-<img src="./assets/notable.svg" width="100%" alt="Notable open source contributions: ethereum.org, ConnectKit, grammY, Get-Started-with-Web3, Python-Discord-Bot-Template merged, Discord-Channel-Moderator" />
-
 [ethereum.org #20360](https://github.com/ethereum/ethereum-org-website/pull/20360) · [ConnectKit #545](https://github.com/family/connectkit/pull/545) · [grammY #1351](https://github.com/grammyjs/website/pull/1351) · [Get-Started-with-Web3 #279](https://github.com/beihaili/Get-Started-with-Web3/pull/279) · [#280](https://github.com/beihaili/Get-Started-with-Web3/pull/280) · [Python-Discord-Bot-Template #126](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/pull/126) · [Discord-Channel-Moderator #14](https://github.com/Refloow/Discord-Channel-Moderator/pull/14)
 
 ## New here: vibe coding
