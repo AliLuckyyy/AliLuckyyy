@@ -46,7 +46,7 @@ Currently exploring: AI assisted development, automation for community work, and
 </p>
 
 <p align="center">
-  <a href="https://gitcity.natrajx.in/AliLuckyyy"><img src="https://gitcity.natrajx.in/api/svg?u=AliLuckyyy&theme=gold" width="100%" alt="Lucky's 3D contribution city in gold" /></a>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliLuckyyy&bg_color=050B17&color=C6AC7B&line=C6AC7B&point=F5EFE0&area=true&area_color=C6AC7B&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Lucky's GitHub contribution activity graph" />
 </p>
 
 <p align="center">
