@@ -1,13 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B17,55:0d2138,100:C6AC7B&height=240&section=header&text=Ali%20%22Lucky%22%20Bakhtiari&fontSize=54&fontColor=F5EFE0&animation=fadeIn&desc=Web3%20%26%20Gaming%20Community%20Manager%20%C2%B7%20New%20Vibe%20Coder&descAlignY=70&descSize=20" width="100%" alt="Ali Lucky Bakhtiari" />
+<img src="./assets/hero.svg" width="100%" alt="Ali Lucky Bakhtiari, Web3 and Gaming Community Manager" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=900&color=C6AC7B&center=true&vCenter=true&width=760&height=48&lines=Web3%20%26%20Gaming%20Community%20Manager;6%2B%20years%20in%20crypto%20communities;100K%2B%20subscriber%20news%20channel%20admin;New%20vibe%20coder%2C%20learning%20in%20public;Building%20small%20tools%20for%20crypto%20%26%20gaming" alt="Web3 and gaming community manager, new vibe coder learning in public" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2600&pause=900&color=C6AC7B&center=true&vCenter=true&width=760&height=48&lines=Web3+%26+Gaming+Community+Manager;6%2B+years+in+crypto+communities;100K%2B+subscriber+news+channel+admin;New+vibe+coder%2C+learning+in+public;Building+small+tools+for+crypto+%26+gaming" alt="Web3 and gaming community manager, new vibe coder learning in public" />
 </p>
 
 <p align="center">
   <a href="https://alilucky.loc.cc/"><img src="https://img.shields.io/badge/%F0%9F%8D%80%20My%20Website-C6AC7B?style=for-the-badge" alt="My website" /></a>
 </p>
-
 
 ## Hey, I'm Lucky
 
@@ -21,7 +20,11 @@ I run crypto and gaming communities and turn daily chaos into clean, active chat
 
 What I do: Discord and Telegram moderation, onboarding and user support, events and AMAs, partnerships and giveaways, and content for X and YouTube.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B17,50:C6AC7B,100:050B17&height=4&section=header" width="100%" alt="" />
+## Open source contributions
+
+<img src="./assets/notable.svg" width="100%" alt="Notable open source contributions: ethereum.org, ConnectKit, grammY, Get-Started-with-Web3, Python-Discord-Bot-Template merged, Discord-Channel-Moderator" />
+
+[ethereum.org #20360](https://github.com/ethereum/ethereum-org-website/pull/20360) · [ConnectKit #545](https://github.com/family/connectkit/pull/545) · [grammY #1351](https://github.com/grammyjs/website/pull/1351) · [Get-Started-with-Web3 #279](https://github.com/beihaili/Get-Started-with-Web3/pull/279) · [#280](https://github.com/beihaili/Get-Started-with-Web3/pull/280) · [Python-Discord-Bot-Template #126](https://github.com/kkrypt0nn/Python-Discord-Bot-Template/pull/126) · [Discord-Channel-Moderator #14](https://github.com/Refloow/Discord-Channel-Moderator/pull/14)
 
 ## New here: vibe coding
 
@@ -32,10 +35,8 @@ Alongside my day to day work, I vibe code small tools and experiments around cry
 Currently exploring: AI assisted development, automation for community work, and small Web3 experiments.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=800&color=58A6FF&center=true&vCenter=true&width=680&height=40&lines=Building%2C%20breaking%2C%20fixing%2C%20learning;AI%20assisted%20development;Automation%20for%20community%20work;Small%20Web3%20experiments" alt="Building breaking fixing learning" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2400&pause=800&color=C6AC7B&center=true&vCenter=true&width=680&height=40&lines=Building%2C+breaking%2C+fixing%2C+learning;AI+assisted+development;Automation+for+community+work;Small+Web3+experiments" alt="Building breaking fixing learning" />
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050B17,50:C6AC7B,100:050B17&height=4&section=header" width="100%" alt="" />
 
 ## GitHub activity
 
@@ -45,19 +46,9 @@ Currently exploring: AI assisted development, automation for community work, and
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AliLuckyyy&theme=tokyonight&hide_border=true&background=050B17&ring=C6AC7B&fire=C6AC7B&currStreakLabel=C6AC7B" alt="Lucky's contribution streak" />
+  <a href="https://gitcity.natrajx.in/AliLuckyyy"><img src="https://gitcity.natrajx.in/api/svg?u=AliLuckyyy&theme=gold" width="100%" alt="Lucky's 3D contribution city in gold" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliLuckyyy&theme=tokyo-night&hide_border=true&area=true&custom_title=Lucky%27s%20GitHub%20Activity" width="100%" alt="Lucky's GitHub activity graph" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=C6AC7B&center=true&vCenter=true&width=700&height=42&lines=Open+to+remote+community+roles;Everything+else+lives+on+alilucky.loc.cc" alt="Open to remote community roles" />
 </p>
-
-<p align="center">
-  <img src="https://gitshine.com/card/AliLuckyyy?layout=snake" width="100%" alt="Animated snake eating Lucky's contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=C6AC7B&center=true&vCenter=true&width=700&height=42&lines=Open%20to%20remote%20community%20roles;Everything%20else%20lives%20on%20alilucky.loc.cc" alt="Open to remote community roles" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C6AC7B,50:0d2138,100:050B17&height=130&section=footer" width="100%" alt="" />
